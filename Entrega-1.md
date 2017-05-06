@@ -34,7 +34,7 @@ Cambiar país actual y tamaño de grupo, por defecto al crearse el usuario la mo
 
 
 ____
-Conversor de monedas utilizando yahoo finance.
+Conversor de monedas utilizando [Yahoo finance](https://github.com/leog91/trip-planner-doc/wiki#yql).
 
 
 
