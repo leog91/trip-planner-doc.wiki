@@ -48,8 +48,11 @@ __________
 
 [angularjs-social-login](https://github.com/heresy/angularjs-social-login)
 
+![diagram](https://raw.githubusercontent.com/leog91/trip-planner-doc/master/Diagram.png)[Diagrama](https://raw.githubusercontent.com/leog91/trip-planner-doc/master/Diagram.png)
 
-[Google Oauth2](https://developers.google.com/identity/protocols/OAuth2)
+
+
+
 
 
 
