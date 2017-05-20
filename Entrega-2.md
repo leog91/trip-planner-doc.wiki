@@ -6,6 +6,7 @@
 
 
 
+
 ____
 ### Actualización de gastos
 
@@ -36,5 +37,7 @@ ____
 -Formato homogéneo de fechas dd/MM/YYYY .
 
 
+____________
 
+![casosdeUso](https://raw.githubusercontent.com/leog91/trip-planner-doc/master/casos%20de%20uso/entrega%202/casos%20uso%20entrega%202.png)
 
