@@ -43,13 +43,13 @@ Carga de gastos (bug)
 ____
 ### Fixed Issues
 
--Al eliminar un item se actualiza la lista.
+- Al eliminar un item se actualiza la lista.
 
--Validaciones.
+- Validaciones.
 
--Boton para acceder a la carga de items desde history.
+- Boton para acceder a la carga de items desde history.
 
--Feedback al usuario mientras utiliza la aplicación.
+- Feedback al usuario mientras utiliza la aplicación.
 
 ____________
 
