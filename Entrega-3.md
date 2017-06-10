@@ -18,7 +18,7 @@ Desde los viajes se pueden acceder a sus gastos(items).
 ____
 ### Agregar categorías
 
-Posibilidad de cargar  categorías personales al sistema, cada usuario tiene las ya establecidas y las propias.
+Posibilidad de cargar categorías personales al sistema, cada usuario tiene las ya establecidas y las propias.
 
 Se visualizan las previamente cargadas desde una tabla, y se pueden eliminar por medio de la misma.
 
@@ -26,16 +26,16 @@ Al eliminar una categoria, y si el usuario tiene items cargados usandola, estos 
 
 
 ____
-### Calculo de gastos
+### Cálculo de gastos
 
-Al hacer una busqueda (/history), se muestra el total gastado.
+Al hacer una búsqueda (/history), se muestra el total gastado.
 
 ____
 ### IONIC
 
 Auth con google, nativo.
 
-Vista de gastos totas
+Vista de gastos totales
 
 Carga de gastos (bug)
 
@@ -49,7 +49,7 @@ ____
 
 -Boton para acceder a la carga de items desde history.
 
--Feedback al usuario mientas utiliza la aplicación.
+-Feedback al usuario mientras utiliza la aplicación.
 
 ____________
 
