@@ -8,7 +8,7 @@
 ____
 ### Validador
 
-- null
+- Campos nulos
 
 - Rango de fechas valido
 
